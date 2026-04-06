@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Connecting to Google Meet...</title>
+  <style>
+    body {
+      background: black;
+      color: lime;
+      font-family: monospace;
+      text-align: center;
+      padding-top: 100px;
+    }
+    .box {
+      border: 2px solid lime;
+      padding: 20px;
+      display: inline-block;
+      box-shadow: 0 0 20px lime;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>🔒 Connecting Securely...</h2>
+  <p id="text"></p>
+</div>
+
+<script>
+let lines = [
+  "Accessing microphone...",
+  "Accessing camera...",
+  "Scanning user identity...",
+  "User detected: TANMAY 😎",
+  "Checking interests...",
+  "⚠️ Tanmay is interested in: Free Food, Late Night Reels & Bakchodi 😂",
+  "Uploading embarrassment data...",
+  "Joining meeting..."
+];
+
+let i = 0;
+
+function typeLine() {
+  if (i < lines.length) {
+    document.getElementById("text").innerHTML += lines[i] + "<br>";
+    i++;
+    setTimeout(typeLine, 1000);
+  } else {
+    setTimeout(() => {
+      document.body.innerHTML = "<h1>😂 PRANKED TANMAY 😂</h1>";
+    }, 1500);
+  }
+}
+
+typeLine();
+</script>
+
+</body>
+</html>
